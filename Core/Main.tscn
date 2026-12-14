@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://bsaycpglv6oik"]
 
-[ext_resource type="Script" uid="uid://cee5wypxj6nbq" path="res://Core/Main.cs" id="1_mlbys"]
+[ext_resource type="Script" uid="uid://chv0xifr6gr0x" path="res://World/Arena.cs" id="1_mgg3w"]
 [ext_resource type="PackedScene" uid="uid://cpaauht1t6r10" path="res://Entities/Player/Player.tscn" id="2_mgg3w"]
+[ext_resource type="PackedScene" uid="uid://ri4ylccvmxr1" path="res://World/Arena.tscn" id="3_m1i1e"]
 
 [node name="Main" type="Node2D" unique_id=1673802418]
-script = ExtResource("1_mlbys")
+script = ExtResource("1_mgg3w")
+
+[node name="Arena" parent="." unique_id=471971397 instance=ExtResource("3_m1i1e")]
 
 [node name="Player" parent="." unique_id=1839209888 instance=ExtResource("2_mgg3w")]
-position = Vector2(576, 324)
+position = Vector2(800, 600)
