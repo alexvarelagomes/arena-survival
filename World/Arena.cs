@@ -17,10 +17,10 @@ public partial class Arena : Node2D
 
     public override void _Draw()
     {
-        // Piso escuro da arena
+        // Cor do Piso da Arena
         DrawRect(new Rect2(Vector2.Zero, ArenaSize), new Color("#1e1e24"));
 
-        // Grade visual para dar percepção de movimento
+        // Cor da grade da Arena
         Color gridColor = new("#2a2a33");
 
         for (float x = GridStep; x < ArenaSize.X; x += GridStep)
@@ -33,7 +33,7 @@ public partial class Arena : Node2D
             DrawLine(new Vector2(0, y), new Vector2(ArenaSize.X, y), gridColor, 1.0f);
         }
 
-        // Borda vermelha marcando o limite físico
+        // Cor da borda da Arena
         DrawRect(new Rect2(Vector2.Zero, ArenaSize), new Color("#ff5555"), filled: false, width: 4.0f);
     }
 
